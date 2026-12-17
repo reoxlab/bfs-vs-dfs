@@ -1,0 +1,9 @@
+{
+  "visitados_bfs": 16606,
+  "visitados_dfs": 8762,
+  "calles_ruta_bfs": 86,
+  "calles_ruta_dfs": 4278,
+  "capas_bfs": 86,
+  "profundidad_max_dfs": 8762,
+  "cociente_visitados": 1.8952293996804384
+}
